@@ -1,0 +1,17 @@
+online_shopping\profiles.yml
+online_shopping\target*/
+logs/
+
+online_shopping\package-lock.yml
+online_shopping\dbt_packages/
+online_shopping/dbt_internal_packages/
+.env
+
+.vscode
+
+.user.yml
+.DS_Store
+
+set-env.sh
+set-env.ps1
+
