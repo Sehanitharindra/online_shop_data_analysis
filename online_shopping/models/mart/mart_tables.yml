@@ -1,0 +1,142 @@
+version: 2
+
+models:
+    - name: mart_customer_profiles
+      description: "This model contains customer profile information, including demographics and purchase history."
+      columns:
+        - name: customer_id
+          description: "Unique identifier for each customer."
+          tests:
+            - unique
+            - not_null
+        - name: first_name
+          description: "Customer's first name."
+          tests:
+            - not_null
+        - name: last_name
+          description: "Customer's last name."
+          tests:
+            - not_null
+        - name: email
+          description: "Customer's email address."  
+          tests:
+            - not_null
+            - unique
+        - name: address
+          description: "Customer's mailing address."
+          tests:
+            - not_null
+        - name: phone_number
+          description: "Customer's contact phone number."
+          tests:
+            - not_null
+        - name: total_orders
+          description: "Total number of orders placed by the customer."
+          tests:
+            - not_null
+        - name: total_spent
+          description: "Total amount spent by the customer across all orders."
+          tests:
+            - not_null
+        - name: average_daily_spent
+          description: "Average amount spent by the customer per day."
+          tests:
+            - not_null
+        - name: customer_segment
+          description: "Segment classification of the customer based on purchasing behavior."
+          tests:
+            - not_null
+            - accepted_values:
+                values: ['Inactive', 'At Risk', 'Loyal', 'New']
+    - name: mart_product_performance
+      description: "This model contains product performance metrics, including sales and rating data."
+      columns:
+        - name: product_id
+          description: "Unique identifier for each product."
+          tests:
+            - unique
+            - not_null
+        - name: product_name
+          description: "Name of the product."
+          tests:
+            - not_null
+        - name: category
+          description: "Category to which the product belongs."
+          tests:
+            - not_null
+        - name: current_price
+          description: "Current selling price of the product."
+          tests:
+            - not_null
+        - name: average_price_over_time
+          description: "Average selling price of the product over a specified time period."
+          tests:
+            - not_null
+        - name: total_orders
+          description: "Total number of orders for the product."
+          tests:
+            - not_null
+        - name: total_quantity_sold
+          description: "Total quantity of the product sold."
+          tests:
+            - not_null
+        - name: total_revenue
+          description: "Total revenue generated from the product."
+          tests:
+            - not_null
+        - name: average_rating
+          description: "Average customer rating for the product."
+          tests:
+            - not_null
+        - name: total_reviews
+          description: "Total number of customer reviews for the product."
+          tests:
+            - not_null
+    - name: mart_order_summary
+      description: "This model contains summarized order information, including order counts and revenue."
+      columns:
+        - name: order_id
+          description: "Unique identifier for each order."
+          tests:
+            - unique
+            - not_null
+        - name: order_date
+          description: "Date when the order was placed."
+          tests:
+            - not_null
+        - name: total_price
+          description: "Total monetary value of the order."
+          tests:
+            - not_null
+        - name: payment_method
+          description: "Payment method used for the order."
+          tests:
+            - not_null
+        - name: amount_paid
+          description: "Total amount paid for the order."
+          tests:
+            - not_null
+        - name: transaction_status
+          description: "Current status of the order transaction (e.g., completed, pending, refunded)."
+          tests:
+            - not_null
+        - name: shipment_date
+          description: "Date when the order was shipped."
+          tests:
+            - not_null
+        - name: delivery_date
+          description: "Date when the order was delivered to the customer."
+          tests:
+            - not_null
+        - name: carrier
+          description: "Shipping carrier used for the order."
+          tests:
+            - not_null
+        - name: tracking_number
+          description: "Tracking number provided by the shipping carrier for the order."
+          tests:
+            - not_null
+        - name: shipment_status
+          description: "Current status of the shipment (e.g., in transit, delivered, delayed)."
+          tests:
+            - not_null

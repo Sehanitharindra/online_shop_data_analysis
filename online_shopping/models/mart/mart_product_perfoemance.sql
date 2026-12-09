@@ -3,10 +3,10 @@ WITH product_orders AS (
         product_id,
         COUNT(DISTINCT order_id) AS total_orders,
         SUM(quantity) AS total_quantity_sold,
-        SUM(price_at_purchase) AS total_revenue,
+        ROUND(SUM(price_at_purchase * quantity), 2) AS total_revenue,
 
-        SUM(price_at_purchase) /
-            NULLIF(SUM(quantity), 0) AS average_price_over_time
+        ROUND(SUM(price_at_purchase * quantity) /
+            NULLIF(SUM(quantity), 0), 2) AS average_price_over_time
 
     FROM {{ ref('stg_order_items') }}
 
@@ -26,7 +26,7 @@ product_info AS (
 product_reviews AS (
     SELECT
         product_id,
-        AVG(rating) AS average_rating,
+        ROUND(AVG(rating), 1) AS average_rating,
         COUNT(review_id) AS total_reviews
     FROM
         {{ ref('stg_reviews') }}
