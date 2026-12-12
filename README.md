@@ -5,7 +5,7 @@
 
 This project demonstrates an end-to-end analytics engineering workflow using dbt and Snowflake.
 
-The dataset was obtained from [Kaggle](<link to kaggle dataset>), uploaded to an AWS S3 bucket, and ingested into Snowflake as raw data. The raw data was then transformed into analytics-ready models using dbt, following industry best practices for data modeling, testing, and documentation.
+The dataset was obtained from [Kaggle](<https://www.kaggle.com/datasets/marthadimgba/online-shop-2024>), uploaded to an AWS S3 bucket, and ingested into Snowflake as raw data. The raw data was then transformed into analytics-ready models using dbt, following industry best practices for data modeling, testing, and documentation.
 
 The main objective of this project was to gain practical experience with dbt and explore its capabilities extensively.
 
