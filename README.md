@@ -121,21 +121,21 @@ The Power BI dashboard consists of three dedicated pages, each developed using d
 
 Provides an overview of order-related metrics and trends, including order volumes, revenue, delivery performance, and monthly sales patterns. The visualisations help analyse order trends and evaluate overall business performance.
 
-![Order Analytics & Insights](\dashboard_screentshots\order_analytics_&_insights.png)
+![Order Analytics & Insights](dashboard_screentshots/order_analytics_&_insights.png)
 
 ### 2. Customer Insights & Segmentation
 **Source model:** `mart_customer_profiles`
 
 Focuses on customer behaviour, purchasing patterns, and customer segmentation. It provides insights into customer profiles, spending patterns, order frequency, and customer retention to support a better understanding of the customer base.
 
-![Customer Insights & Segmentation](\dashboard_screentshots\customer_insights_&_segmentation.png)
+![Customer Insights & Segmentation](dashboard_screentshots/customer_insights_&_segmentation.png)
 
 ### 3. Product Performance Overview
 **Source model:** `mart_product_performance`
 
 Analyses product-level performance through metrics such as revenue, quantities sold, and product contributions to overall sales. The visualisations help identify top-performing products and understand product sales trends.
 
-![Product Performance Overview](\dashboard_screentshots\product_performance_overview.png)
+![Product Performance Overview](dashboard_screentshots/product_performance_overview.png)
 ## Business Value
 
 These analytical models enable business users to:
